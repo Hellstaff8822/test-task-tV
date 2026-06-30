@@ -1,6 +1,5 @@
 @import "vendors/reset.css";
 
-/* CSS Reset additions */
 * {
   box-sizing: border-box;
 }
@@ -16,7 +15,6 @@ body {
   overflow-x: hidden;
 }
 
-/* Wavy decorative backgrounds */
 .bg-waves {
   position: absolute;
   top: 0;
@@ -43,7 +41,7 @@ body {
   height: auto;
 }
 
-/* App Layout Container */
+
 .app-container {
   max-width: 836px;
   margin: 0 auto;
@@ -52,13 +50,13 @@ body {
   z-index: 11;
 }
 
-/* Profile Header Section */
+
 .profile-header {
   position: relative;
   z-index: 10;
   width: 100%;
   height: 172px;
-  padding: 17px 0; /* 172 - 138 (logo) = 34 / 2 = 17 */
+  padding: 17px 0; 
   background: rgba(255, 255, 255, 0.67);
   backdrop-filter: blur(10px);
   box-shadow:
@@ -85,7 +83,6 @@ body {
   margin-left: 40px;
 }
 
-/* Hexagon Logo Container */
 .logo-hexagon {
   display: flex;
   align-items: center;
@@ -100,7 +97,6 @@ body {
   object-fit: contain;
 }
 
-/* Profile Details Stacked as Column */
 .profile-info {
   display: flex;
   flex-direction: column;
@@ -153,7 +149,6 @@ body {
   font-weight: 700;
 }
 
-/* Filter Controls Layout */
 .feed-controls {
   display: flex;
   align-items: center;
@@ -174,7 +169,6 @@ body {
   color: #333;
 }
 
-/* Custom Styled Flatpickr Inputs */
 .flatpickr-wrapper {
   position: relative;
   display: flex;
@@ -208,7 +202,6 @@ body {
   color: #999;
 }
 
-/* Clear (X) button inside input */
 .clear-date-btn {
   position: absolute;
   right: 32px;
@@ -216,7 +209,7 @@ body {
   border: none;
   cursor: pointer;
   padding: 4px;
-  display: none; /* Shown dynamically in JS when value is present */
+  display: none;
   align-items: center;
   justify-content: center;
 }
@@ -225,7 +218,6 @@ body {
   stroke: #666;
 }
 
-/* Calendar Toggle Button */
 .calendar-icon-btn {
   position: absolute;
   right: 10px;
@@ -245,7 +237,6 @@ body {
   margin-bottom: 20px;
 }
 
-/* Layout switchers */
 .layout-toggle-group {
   display: flex;
   gap: 8px;
@@ -273,12 +264,10 @@ body {
   background-color: #eef5fc;
 }
 
-/* Feed Main Content */
 .feed-main {
   margin-top: 26px;
 }
 
-/* Feed Grid Mode */
 .feed-grid-mode {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
@@ -302,7 +291,6 @@ body {
   box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
 }
 
-/* Post Image Visibility */
 .post-image.grid-image {
   display: block;
 }
@@ -329,7 +317,6 @@ body {
   object-fit: cover;
 }
 
-/* Feed Grid Details Layout */
 .feed-grid-mode .post-details {
   padding: 12px;
   font-size: 13px;
@@ -419,7 +406,6 @@ body {
   fill: currentColor;
 }
 
-/* Feed List Mode */
 .feed-list-mode {
   display: flex;
   flex-direction: column;
@@ -458,7 +444,7 @@ body {
 
 .feed-list-mode .post-details {
   display: grid;
-  grid-template-columns: 10fr 9fr 6fr; /* Adjust ratios to push the 3rd col closer to right */
+  grid-template-columns: 10fr 9fr 6fr; 
   flex-grow: 1;
   align-items: center;
   gap: 20px;
@@ -556,7 +542,6 @@ body {
   cursor: not-allowed;
 }
 
-/* Customize Flatpickr Calendar */
 .flatpickr-calendar {
   border-radius: 8px;
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
@@ -582,7 +567,6 @@ body {
   border-color: #4a90e2;
 }
 
-/* Responsiveness */
 @media (max-width: 992px) {
   .feed-grid-mode {
     grid-template-columns: repeat(3, 1fr);
